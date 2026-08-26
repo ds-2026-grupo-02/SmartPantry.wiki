@@ -1,0 +1,1 @@
+Bienvenido a la documentación técnica del proyecto Despensa Inteligente.
