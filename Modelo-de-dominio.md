@@ -1,12 +1,23 @@
 # Modelo de dominio
-En esta sección se domunta el modelo de dominio del sistema, incluyendo las entidades principales, sus atributos y las relaciones entre ellas.
+En esta sección se documenta el modelo de dominio del sistema, incluyendo las entidades principales, sus atributos y las relaciones entre ellas.
 
 ## Operaciones principales
 * Agregar un producto a la despensa
 * Buscar un producto por código de barras o por su nombre y ver sus detalles
-* Generar advertencias al detectar coincidencias entre alergenos/ingredientes del producto y las preferencias de usuario
+* Generar advertencias al detectar coincidencias entre alérgenos/ingredientes del producto y las preferencias de usuario
 * Generar alertas cuando hay ítems de la despensa próximos a vencer
 * Configurar preferencias alimentarias (alérgenos/ingredientes a vigilar)
 * Guardar un producto externo en la base interna.
 
 ## Diagrama de clases / Entidades
+
+
+
+## Invariantes
+
+- Cada usuario tiene una única despensa.
+- Ningún usuario puede modificar la despensa de otro.
+- La cantidad de ítems de la despensa no puede tener valores negativos.
+- Un producto se identifica de forma única por su código de barras.
+- Una advertencia se genera únicamente con información disponible en el producto; si falta un dato, se indica como no verificable.
+- Un ítem de una despensa hace referencia a exactamente un producto identificado por su código de barras.
