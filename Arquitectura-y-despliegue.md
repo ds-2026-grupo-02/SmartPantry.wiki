@@ -20,8 +20,8 @@ Para el desarrollo del sistema de **Despensa inteligente y perfil nutricional** 
 * **Riesgo principal:** Existe el riesgo potencial de sufrir acoplamiento interno entre las capas si no se respetan estrictamente las responsabilidades y dependencias unidireccionales que propone ABP.
 
 ## Diagrama de componentes
-
-
+<img width="100%" height=auto alt="Diagrama UML de componentes"
+[Descargar archivo editable](https://drive.google.com/file/d/1h6IL7QiW5YTUA0MUXaIzWiTBu2mwCygp/view?usp=drive_link)
 
 ## Diagrama de despliegue
 
