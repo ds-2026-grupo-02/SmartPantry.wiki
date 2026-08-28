@@ -18,3 +18,13 @@ Para el desarrollo del sistema de **Despensa inteligente y perfil nutricional** 
 ### Justificación de la arquitectura elegida:
 * **Ventaja principal:** Ofrece una menor complejidad general para diseñar, desarrollar, probar y desplegar la aplicación durante el transcurso de la cursada.
 * **Riesgo principal:** Existe el riesgo potencial de sufrir acoplamiento interno entre las capas si no se respetan estrictamente las responsabilidades y dependencias unidireccionales que propone ABP.
+
+## Diagrama de componentes
+
+
+
+## Diagrama de despliegue
+
+<img width="100%" height=auto alt="Diagrama UML de despliegue" src="https://github.com/user-attachments/assets/2a03b82d-6876-4964-96f8-51c005381a08" />
+
+[Descargar archivo editable](https://drive.google.com/file/d/1O3c1c5Pj5utP2s1pRwfQwMcWHmCBp0YM/view?usp=drive_link)
