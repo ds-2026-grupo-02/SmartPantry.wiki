@@ -14,7 +14,7 @@ En esta sección se documenta el modelo de dominio del sistema, incluyendo las e
 
 <img width="1492" height="1277" alt="modeloConceptual" src="https://github.com/user-attachments/assets/8772ad9a-98a5-4389-91e1-9a33c17302d1" />
 
-[Diagrama Conceptual](https://drive.google.com/file/d/1Kd4y72GbNPpLfYhe1yjY3EqFrfieh8-E/view?usp=drive_link)
+[Descargar archivo editable](https://drive.google.com/file/d/1Kd4y72GbNPpLfYhe1yjY3EqFrfieh8-E/view?usp=drive_link)
 
 
 ## Invariantes
