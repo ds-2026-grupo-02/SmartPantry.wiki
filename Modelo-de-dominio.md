@@ -29,5 +29,5 @@ En esta sección se documenta el modelo de dominio del sistema, incluyendo las e
 ### Decisiones de diseño y evolución del dominio
 
 * **Simplificación del atributo `Unidad` en `PantryItem`:**
-  Durante el desarrollo de las funcionalidades de la despensa (RF-11), el equipo decidió no utilizar las propiedades `Unidad` ni `Cantidad` en el modelo de dominio ni en los DTOs del sistema. En su lugar, la entidad `Producto` contiene `Cantidad`, el cual especifica la cantidad especificada en el envase (por ejemplo, 500 g).
+  Durante el desarrollo de las funcionalidades de la despensa (RF-11), el equipo decidió no utilizar las propiedades `Unidad` ni `Cantidad` en el modelo de dominio ni en los DTOs del sistema. En su lugar, la entidad `Producto` contiene `Cantidad`, el cual especifica la cantidad y unidad impresas en el envase (por ejemplo, 500 g).
 
