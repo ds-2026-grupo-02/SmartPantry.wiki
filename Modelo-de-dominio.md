@@ -26,7 +26,7 @@ En esta sección se documenta el modelo de dominio del sistema, incluyendo las e
 - Una advertencia se genera únicamente con información disponible en el producto; si falta un dato, se indica como no verificable.
 - Un ítem de una despensa hace referencia a exactamente un producto identificado por su código de barras.
 
-### 💡 Decisiones de diseño y evolución del dominio
+### Decisiones de diseño y evolución del dominio
 
 * **Simplificación del atributo `Unidad` en `PantryItem`:**
   Durante el desarrollo de las funcionalidades de la despensa (RF-11), el equipo decidió no utilizar la propiedad `Unidad` en el modelo de dominio ni en los DTOs del sistema.
