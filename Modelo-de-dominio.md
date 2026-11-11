@@ -29,5 +29,5 @@ En esta sección se documenta el modelo de dominio del sistema, incluyendo las e
 ### Decisiones de diseño y evolución del dominio
 
 * **Simplificación del atributo `Unidad` en `PantryItem`:**
-  Durante el desarrollo de las funcionalidades de la despensa (RF-11), el equipo decidió no utilizar la propiedad `Unidad` en el modelo de dominio ni en los DTOs del sistema.
-  * **Justificación:** Las operaciones de control de stock y consumo de la despensa se gestionan mediante cantidades absolutas (números enteros/decimales). Para mantener un modelo limpio, reducir complejidad innecesaria en la UI y simplificar las validaciones del servidor, las operaciones de actualización responden únicamente por los atributos `Cantidad` (que no puede ser negativa) y `FechaVencimiento`.
+  Durante el desarrollo de las funcionalidades de la despensa (RF-11), el equipo decidió no utilizar las propiedades `Unidad` ni `Cantidad` en el modelo de dominio ni en los DTOs del sistema. En su lugar, la entidad `Producto` contiene `Cantidad`, el cual especifica la cantidad especificada en el envase (por ejemplo, 500 g).
+
