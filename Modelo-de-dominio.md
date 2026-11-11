@@ -25,3 +25,9 @@ En esta sección se documenta el modelo de dominio del sistema, incluyendo las e
 - Un producto se identifica de forma única por su código de barras.
 - Una advertencia se genera únicamente con información disponible en el producto; si falta un dato, se indica como no verificable.
 - Un ítem de una despensa hace referencia a exactamente un producto identificado por su código de barras.
+
+### 💡 Decisiones de diseño y evolución del dominio
+
+* **Simplificación del atributo `Unidad` en `PantryItem`:**
+  Durante el desarrollo de las funcionalidades de la despensa (RF-11), el equipo decidió no utilizar la propiedad `Unidad` en el modelo de dominio ni en los DTOs del sistema.
+  * **Justificación:** Las operaciones de control de stock y consumo de la despensa se gestionan mediante cantidades absolutas (números enteros/decimales). Para mantener un modelo limpio, reducir complejidad innecesaria en la UI y simplificar las validaciones del servidor, las operaciones de actualización responden únicamente por los atributos `Cantidad` (que no puede ser negativa) y `FechaVencimiento`.
