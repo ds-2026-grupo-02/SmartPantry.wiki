@@ -31,5 +31,6 @@ En esta sección se documenta el modelo de dominio del sistema, incluyendo las e
 * **Simplificación del atributo `Unidad` en `PantryItem`:**
   Durante el desarrollo de las funcionalidades de la despensa (RF-11), el equipo decidió no utilizar las propiedades `Unidad` ni `Cantidad` en el modelo de dominio ni en los DTOs del sistema. En su lugar, la entidad `Producto` contiene `Cantidad`, el cual especifica la cantidad y unidad impresas en el envase (por ejemplo, 500 g).
 
-* **Umbral de vencimiento y cálculo de estado (3 días):** Se definió un umbral por defecto de **3 días** (`UmbralVencimiento`) evaluado sobre la fecha actual abstraída mediante `IClock` para unificar el cálculo de `EstadoVencimiento` (`SinFecha`, `Vigente`, `ProximoAVencer`, `Vencido`) en `DespensaAppService` y la generación/actualización de advertencias (`AdvertenciaVencimiento` / `GestorAdvertenciasVencimiento`). Un ítem se considera `ProximoAVencer` cuando faltan entre `0` y `3` días (inclusive) para su vencimiento y no está consumido; si la fecha ya pasó (`< 0` días), pasa a `Vencido` y no genera ni mantiene advertencias de próximo a vencer activas.
+* **Umbral de vencimiento y estados de ítems:** 
+  Se definió un umbral por defecto de 3 días para clasificar ítems como ProximoAVencer, Vigente (> 3 días), Vencido (< 0 días) o SinFecha, utilizando IClock para mantener el cálculo consistente.
 
