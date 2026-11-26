@@ -32,5 +32,5 @@ En esta sección se documenta el modelo de dominio del sistema, incluyendo las e
   Durante el desarrollo de las funcionalidades de la despensa (RF-11), el equipo decidió no utilizar las propiedades `Unidad` ni `Cantidad` en el modelo de dominio ni en los DTOs del sistema. En su lugar, la entidad `Producto` contiene `Cantidad`, el cual especifica la cantidad y unidad impresas en el envase (por ejemplo, 500 g).
 
 * **Umbral de vencimiento y estados de ítems:** 
-  e estableció un umbral por defecto de 3 días para considerar un ítem como ProximoAVencer, Vigente si faltan más días, Vencido si la fecha ya pasó y SinFecha si no tiene fecha de vencimiento asignada. El cálculo se realiza de forma consistente usando IClock y desactiva advertencias si el ítem se consume, queda sin fecha o supera el umbral.
+  Se estableció un umbral por defecto de 3 días para considerar un ítem como ProximoAVencer, Vigente si faltan más días, Vencido si la fecha ya pasó y SinFecha si no tiene fecha de vencimiento asignada. El cálculo se realiza de forma consistente usando IClock y desactiva advertencias si el ítem se consume, queda sin fecha o supera el umbral.
 
