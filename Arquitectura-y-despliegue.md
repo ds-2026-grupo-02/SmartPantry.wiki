@@ -30,3 +30,8 @@ Para el desarrollo del sistema de **Despensa inteligente y perfil nutricional** 
 <img width="100%" height=auto alt="Diagrama UML de despliegue" src="https://github.com/user-attachments/assets/2a03b82d-6876-4964-96f8-51c005381a08" />
 
 [Descargar archivo editable](https://drive.google.com/file/d/1O3c1c5Pj5utP2s1pRwfQwMcWHmCBp0YM/view?usp=drive_link)
+
+## Notas de implementación respecto a los diagramas del TP03
+
+* **Integración externa desacoplada:** La capa `Application` depende de la interfaz `IExternalProductCatalogClient`; la implementación concreta contra Open Food Facts (`OpenFoodFactsProductCatalogClient`) reside en `SmartPantry.HttpApi.Host` usando `IHttpClientFactory` y opciones tipadas (`OpenFoodFactsOptions`).
+* **Procesamiento periódico embebido:** `WorkerVencimientos` corre como Background Worker de ABP dentro del mismo proceso monolítico `SmartPantry.HttpApi.Host`, manteniendo la arquitectura de un único backend desplegable.
