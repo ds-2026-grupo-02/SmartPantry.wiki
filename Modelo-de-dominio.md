@@ -6,7 +6,7 @@ En esta sección se documenta el modelo de dominio implementado del sistema, inc
 
 - Buscar un producto por código de barras o texto y consultar su detalle nutricional.
 - Guardar un producto externo en el catálogo interno y detectar actualizaciones disponibles.
-- Agregar productos a la despensa personal indicando cantidad de unidades (`1` a `50`) y fecha de vencimiento opcional de cada uno.
+- Agregar productos a la despensa personal indicando cantidad de unidades (1 a 50) y fecha de vencimiento opcional de cada uno.
 - Administrar la despensa personal: lista de productos activos, historial de consumidos, edición de fecha de vencimiento, marcar ítem como consumido, eliminar ítem y registrar notas privadas.
 - Configurar preferencias alimentarias (alérgenos e ingredientes a vigilar) y visibilidad de alertas.
 - Evaluar advertencias alimentarias al consultar y guardar productos.
