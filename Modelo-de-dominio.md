@@ -146,7 +146,7 @@ classDiagram
 ## Invariantes
 
 - Cada usuario tiene una única despensa y administra sus propios ítems, preferencias, notas y advertencias.
-- Cada `ItemDespensa` representa una unidad física individual de un `Producto` existente. El alta en lote solo admite cantidades enteras positivas (`1` a `50`).
+- Cada `ItemDespensa` representa una unidad física individual de un `Producto` existente. El alta en lote solo admite cantidades enteras positivas (1 a 50).
 - Un producto interno se identifica de forma única por su código de barras y debe tener al menos un nombre válido en inglés.
 - Un producto referenciado por ítems de despensa no puede borrarse.
 - Una advertencia alimentaria se genera únicamente con información disponible en el producto. Si no hay coincidencias o falta información de ingredientes o alérgenos entonces no se puede afirmar que no hay riesgo (`NoVerificable`).
